@@ -1,0 +1,17 @@
+node_modules/
+.next/
+.env.local
+.env
+*.env
+dist/
+.DS_Store
+maab-marketing-platform.bundle
+maab-marketing-platform.tar.gz
+.claude/
+.next-stale-*/
+*.zip
+*.tar.gz
+*.tsbuildinfo
+*.xlsx
+Icon*
+*.tsbuildinfo*
